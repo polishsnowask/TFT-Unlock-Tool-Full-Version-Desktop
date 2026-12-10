@@ -6,18 +6,17 @@ TFT Unlock Tool — Windows setup and configuration · Premium workspace · Zero
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **TFT Unlock Tool** for Windows.
+> **This is the download page.** Use the link below to get **TFT Unlock Tool** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[cvxbunrxgce.hoilroi.top](https://cvxbunrxgce.hoilroi.top/)** |
-| **Full URL** | `https://cvxbunrxgce.hoilroi.top/` |
+| **Direct link** | **[Link](https://cvxbunrxgce.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[cvxbunrxgce.hoilroi.top](https://cvxbunrxgce.hoilroi.top/)** in your browser
+1. Open **[Install](https://cvxbunrxgce.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
